@@ -1,0 +1,3 @@
+# MIA - MODELOS DE INTELIGENCIA ARTIFICIAL
+
+Profesor: Alberto Márquez
